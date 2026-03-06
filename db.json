@@ -1,0 +1,19 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Jugo de Zanahoria",
+      "precio": "123"
+    },
+    {
+      "nombre": "Rib Eye 800g",
+      "precio": "20",
+      "id": 4
+    },
+    {
+      "nombre": "elegir plawecwec",
+      "precio": "9999",
+      "id": 6
+    }
+  ]
+}
